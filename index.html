@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexa Design Studio — Transformando Ideias em Projetos Profissionais</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header id="header">
+    <nav class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-mark">N</span>
+        <span class="logo-text">exa <em>Studio</em></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="servicos.html">Ver detalhes</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#precos">Preços</a></li>
+        <li><a href="#contato" class="nav-cta">Solicitar orçamento</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#servicos">Serviços</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#precos">Preços</a>
+      <a href="#contato">Solicitar orçamento</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="hero-tag">Nexa Design Studio</span>
+        <h1>Transformando ideias em projetos profissionais.</h1>
+        <p>Design, apresentações, planilhas e sites feitos com cuidado e atenção para quem quer resultados de verdade.</p>
+        <div class="hero-btns">
+          <a href="#contato" class="btn btn-primary">Solicitar orçamento</a>
+          <a href="#servicos" class="btn btn-outline">Ver serviços</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="img/logo_Nexa.png" alt="Design criativo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="servicos" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">O que fazemos</span>
+        <h2>Serviços</h2>
+        <p>Soluções sob medida para cada necessidade — do design visual ao desenvolvimento web.</p>
+      </div>
+      <div class="services-grid">
+
+        <a href="servicos.html#thumbnails" class="service-card">
+          <div class="sc-icon">🎨</div>
+          <h3>Thumbnails e Artes</h3>
+          <p>Criação de miniaturas para YouTube e artes para redes sociais com identidade visual marcante.</p>
+          <ul>
+            <li>Thumbnails para YouTube</li>
+            <li>Posts e stories</li>
+            <li>Artes personalizadas</li>
+          </ul>
+        </a>
+
+        <a href="servicos.html#slides" class="service-card">
+          <div class="sc-icon">📊</div>
+          <h3>Apresentações em Slides</h3>
+          <p>Slides profissionais e bem estruturados para trabalhos, seminários e reuniões empresariais.</p>
+          <ul>
+            <li>Trabalhos escolares e TCC</li>
+            <li>Seminários</li>
+            <li>Apresentações empresariais</li>
+          </ul>
+        </a>
+
+        <a href="servicos.html#excel" class="service-card">
+          <div class="sc-icon">📈</div>
+          <h3>Planilhas em Excel</h3>
+          <p>Planilhas organizadas e automatizadas para controle financeiro e análise de dados.</p>
+          <ul>
+            <li>Controle financeiro</li>
+            <li>Gráficos e dashboards</li>
+            <li>Tabelas automatizadas</li>
+          </ul>
+        </a>
+
+        <a href="servicos.html#sites" class="service-card">
+          <div class="sc-icon">💻</div>
+          <h3>Desenvolvimento de Sites</h3>
+          <p>Sites modernos, rápidos e responsivos para portfólios, negócios e landing pages.</p>
+          <ul>
+            <li>Landing pages</li>
+            <li>Portfólios</li>
+            <li>Sites empresariais</li>
+          </ul>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Portfólio</span>
+        <h2>Alguns trabalhos</h2>
+        <p>Exemplos do tipo de projeto que desenvolvemos.</p>
+      </div>
+      <div class="portfolio-filters">
+        <button class="pf-btn active" data-filter="all">Todos</button>
+        <button class="pf-btn" data-filter="thumb">Artes</button>
+        <button class="pf-btn" data-filter="slides">Slides</button>
+        <button class="pf-btn" data-filter="excel">Planilhas</button>
+        <button class="pf-btn" data-filter="web">Sites</button>
+      </div>
+      <div class="portfolio-grid" id="portfolioGrid">
+
+        <div class="portfolio-item" data-cat="thumb">
+          <img src="img/youtube_roupa.png" alt="Thumbnail YouTube" loading="lazy" />
+          <div class="pi-info">
+            <span>Arte / Thumbnail</span>
+            <h4>YouTube Gaming</h4>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="slides">
+          <img src="img/slide_canva.png" alt="Apresentação" loading="lazy" />
+          <div class="pi-info">
+            <span>Slides</span>
+            <h4>Pitch Empresarial</h4>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="web">
+          <img src="img/cardapio_site.png" alt="Site moderno" loading="lazy" />
+          <div class="pi-info">
+            <span>Site</span>
+            <h4>Landing Page</h4>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="excel">
+          <img src="img/exel.png" alt="Planilha" loading="lazy" />
+          <div class="pi-info">
+            <span>Planilha</span>
+            <h4>Dashboard Financeiro</h4>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="thumb">
+          <img src="img/tiktok_roupa.png" alt="Arte Social" loading="lazy" />
+          <div class="pi-info">
+            <span>Arte / Redes Sociais</span>
+            <h4>Pack Instagram</h4>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-cat="web">
+          <img src="img/codigo_site.png" alt="Portfólio" loading="lazy" />
+          <div class="pi-info">
+            <span>Site</span>
+            <h4>Portfólio Criativo</h4>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="sobre" class="section">
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-img">
+          <img src="img/logotipo_Nexa.png" alt="Equipe trabalhando" loading="lazy" />
+        </div>
+        <div class="about-text">
+          <span class="section-tag">Sobre nós</span>
+          <h2>Quem somos</h2>
+          <p>A Nexa Design Studio é um estúdio criativo focado em soluções digitais de qualidade. Acreditamos que um bom design vai além da estética — ele resolve problemas e comunica de forma clara.</p>
+          <p>Trabalhamos com dedicação em cada projeto, cuidando dos detalhes do início ao fim. Nosso objetivo é entregar algo que você realmente use e que funcione.</p>
+          <div class="about-items">
+            <div class="about-item">
+              <strong>Qualidade</strong>
+              <p>Entregamos apenas o que nos orgulha assinar.</p>
+            </div>
+            <div class="about-item">
+              <strong>Prazo</strong>
+              <p>Compromisso com datas combinadas.</p>
+            </div>
+            <div class="about-item">
+              <strong>Suporte</strong>
+              <p>Acompanhamento próximo durante todo o projeto.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="precos" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Preços</span>
+        <h2>Investimento</h2>
+        <p>Valores iniciais — o orçamento final é personalizado para o seu projeto.</p>
+      </div>
+      <div class="pricing-grid">
+
+        <div class="price-card">
+          <div class="pc-icon">🎨</div>
+          <h3>Thumbnail / Arte</h3>
+          <div class="pc-price"><span>a partir de</span><strong>R$ 25</strong></div>
+          <ul>
+            <li>Arquivo em alta resolução</li>
+            <li>2 revisões inclusas</li>
+            <li>Entrega em até 24h</li>
+          </ul>
+          <a href="#contato" class="btn btn-outline">Solicitar</a>
+        </div>
+
+        <div class="price-card">
+          <div class="pc-icon">📊</div>
+          <h3>Apresentação</h3>
+          <div class="pc-price"><span>a partir de</span><strong>R$ 50</strong></div>
+          <ul>
+            <li>Design personalizado</li>
+            <li>Até 15 slides</li>
+            <li>3 revisões inclusas</li>
+          </ul>
+          <a href="#contato" class="btn btn-outline">Solicitar</a>
+        </div>
+
+        <div class="price-card price-highlight">
+          <div class="pc-badge">Mais pedido</div>
+          <div class="pc-icon">💻</div>
+          <h3>Site Profissional</h3>
+          <div class="pc-price"><span>a partir de</span><strong>R$ 350</strong></div>
+          <ul>
+            <li>Design responsivo exclusivo</li>
+            <li>Domínio + hospedagem</li>
+            <li>SEO básico</li>
+            <li>Suporte por 30 dias</li>
+          </ul>
+          <a href="#contato" class="btn btn-primary">Solicitar</a>
+        </div>
+
+        <div class="price-card">
+          <div class="pc-icon">📈</div>
+          <h3>Planilha Excel</h3>
+          <div class="pc-price"><span>a partir de</span><strong>R$ 45</strong></div>
+          <ul>
+            <li>Fórmulas personalizadas</li>
+            <li>Dashboard visual</li>
+            <li>2 revisões inclusas</li>
+          </ul>
+          <a href="#contato" class="btn btn-outline">Solicitar</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contato" class="section">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-info">
+          <span class="section-tag">Contato</span>
+          <h2>Vamos conversar?</h2>
+          <p>Conta pra gente o que você precisa. Respondemos em até 24 horas com uma proposta.</p>
+          <div class="contact-links">
+            <a href="https://wa.me/556993563596" class="contact-link contact-link-wpp" target="_blank" rel="noopener">
+              <div class="cl-icon wpp">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              </div>
+              <div class="cl-text">
+                <strong>WhatsApp</strong>
+                <span>(69) 9356-3596</span>
+              </div>
+              <div class="cl-arrow">→</div>
+            </a>
+            <a href="mailto:nicolasclaro899@gmail.com" class="contact-link contact-link-mail">
+              <div class="cl-icon mail">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="white" stroke-width="1.5"/><path d="M22 6l-10 7L2 6" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <div class="cl-text">
+                <strong>E-mail</strong>
+                <span>nicolasclaro899@gmail.com</span>
+              </div>
+              <div class="cl-arrow">→</div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="servico">Serviço</label>
+              <select id="servico" name="servico">
+                <option value="">Selecione um serviço</option>
+                <option>Thumbnail / Arte</option>
+                <option>Apresentação em Slides</option>
+                <option>Planilha em Excel</option>
+                <option>Desenvolvimento de Site</option>
+                <option>Outro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="5" placeholder="Descreva seu projeto..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">Enviar pelo WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-mark">N</span>
+            <span class="logo-text">exa <em>Studio</em></span>
+          </a>
+          <p>Design estratégico e tecnologia para transformar suas ideias em realidade.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram" class="social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+            </a>
+            <a href="https://wa.me/556993563596" aria-label="WhatsApp" class="social-link" target="_blank">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Serviços</h4>
+          <ul>
+            <li><a href="#servicos">Thumbnails e Artes</a></li>
+            <li><a href="#servicos">Apresentações em Slides</a></li>
+            <li><a href="#servicos">Planilhas em Excel</a></li>
+            <li><a href="#servicos">Desenvolvimento de Sites</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Páginas</h4>
+          <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#precos">Preços</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="mailto:contato@nexadesign.com.br">contato@nexadesign.com.br</a></li>
+            <li><a href="https://wa.me/556993563596" target="_blank">(69) 9356-3596</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Nexa Design Studio. Todos os direitos reservados.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <a href="https://wa.me/556993563596" class="whatsapp-fab" target="_blank" aria-label="WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- VOLTAR AO TOPO -->
+  <button class="back-top" id="backTop" aria-label="Voltar ao topo">
+    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 14V6M6 10l4-4 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
