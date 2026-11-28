@@ -144,7 +144,7 @@ input, textarea, select { font-family: inherit; }
 }
 .logo-mark {
   width: 34px; height: 34px;
-  background: var(--blue);
+  
   border-radius: 9px;
   display: grid;
   place-items: center;
